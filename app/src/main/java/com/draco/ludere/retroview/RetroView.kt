@@ -64,8 +64,8 @@ class RetroView(private val context: Context, private val compositeDisposable: C
         )
         params.gravity = Gravity.CENTER
         view.layoutParams = params
-                val metrics = resources.displayMetrics
-             view.scaleX = (metrics.widthPixels.toFloat() / metrics.heightPixels.toFloat()) / 1.5f
+        view.scaleX = 1.7778f / 1.5f
+        
         
         
     }
