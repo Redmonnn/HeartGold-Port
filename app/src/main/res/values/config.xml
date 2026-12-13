@@ -13,7 +13,7 @@
     <bool name="config_load_bytes">false</bool>
 
     <!-- Core variables (key=value separated by commas) -->
-    <string name="config_variables"></string>
+    <string name="config_variables">mgba_frameskip=0,mgba_frameskip_threshold=33,mgba_interframe_blending=OFF,mgba_idle_optimization=Remove Known</string>
 
     <!-- Fast forward speed multiplier -->
     <integer name="config_fast_forward_multiplier">2</integer>
