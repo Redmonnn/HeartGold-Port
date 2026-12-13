@@ -59,8 +59,8 @@ class RetroView(private val context: Context, private val compositeDisposable: C
 
     init {
         val params = FrameLayout.LayoutParams(
-            FrameLayout.LayoutParams.WRAP_CONTENT,
-            FrameLayout.LayoutParams.WRAP_CONTENT,
+            FrameLayout.LayoutParams.MATCH_PARENT,
+            FrameLayout.LayoutParams.MATCH_PARENT,
         )
         params.gravity = Gravity.CENTER
         view.layoutParams = params
