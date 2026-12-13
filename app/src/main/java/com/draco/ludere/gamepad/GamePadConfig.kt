@@ -16,32 +16,31 @@ class GamePadConfig(
     companion object {
         val BUTTON_START = ButtonConfig(
             id = KeyEvent.KEYCODE_BUTTON_START,
-            label = "+"
-        )
-
+        iconId = R.drawable.icone_start
+    )
         val BUTTON_SELECT = ButtonConfig(
             id = KeyEvent.KEYCODE_BUTTON_SELECT,
-            label = "-"
+            iconId = R.drawable.icone_select
         )
 
         val BUTTON_L1 = ButtonConfig(
             id = KeyEvent.KEYCODE_BUTTON_L1,
-            label = "L"
+            iconId = R.drawable.icone_l
         )
 
         val BUTTON_R1 = ButtonConfig(
             id = KeyEvent.KEYCODE_BUTTON_R1,
-            label = "R"
+            iconId = R.drawable.icone_r
         )
 
         val BUTTON_A = ButtonConfig(
             id = KeyEvent.KEYCODE_BUTTON_A,
-            label = "A"
+            iconId = R.drawable.icone_a
         )
 
         val BUTTON_B = ButtonConfig(
             id = KeyEvent.KEYCODE_BUTTON_B,
-            label = "B"
+            iconId = R.drawable.icone_b
         )
 
         val BUTTON_X = ButtonConfig(
