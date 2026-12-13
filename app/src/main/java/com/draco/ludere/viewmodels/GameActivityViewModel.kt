@@ -212,7 +212,7 @@ class GameActivityViewModel(application: Application) : AndroidViewModel(applica
     /**
      * Class to handle the menu dialog actions
      */
-    inner class MenuOnClickListener : DialogInterface.OnClickListener {
+         inner class MenuOnClickListener : DialogInterface.OnClickListener {
         private val context = getApplication<Application>().applicationContext
 
         val menuOptions = arrayOf(
@@ -220,7 +220,8 @@ class GameActivityViewModel(application: Application) : AndroidViewModel(applica
             context.getString(R.string.menu_save_state),
             context.getString(R.string.menu_load_state),
             context.getString(R.string.menu_mute),
-            context.getString(R.string.menu_fast_forward)
+            context.getString(R.string.menu_fast_forward),
+            context.getString(R.string.menu_toggle_controls)
         )
 
         override fun onClick(dialog: DialogInterface?, which: Int) {
@@ -229,7 +230,7 @@ class GameActivityViewModel(application: Application) : AndroidViewModel(applica
                 context.getString(R.string.menu_save_state) -> retroView?.let {
                     retroViewUtils?.saveState(it)
                 }
-                context.getString(R.string.menu_load_state) -> retroView?.let{
+                context.getString(R.string.menu_load_state) -> retroView?.let {
                     retroViewUtils?.loadState(it)
                 }
                 context.getString(R.string.menu_mute) -> retroView?.let {
@@ -237,6 +238,13 @@ class GameActivityViewModel(application: Application) : AndroidViewModel(applica
                 }
                 context.getString(R.string.menu_fast_forward) -> retroView?.let {
                     retroViewUtils?.fastForward(it)
+                }
+                context.getString(R.string.menu_toggle_controls) -> {
+                    leftGamePad?.pad?.let { pad ->
+                        val next = if (pad.visibility == View.VISIBLE) View.GONE else View.VISIBLE
+                        pad.visibility = next
+                        rightGamePad?.pad?.visibility = next
+                    }
                 }
             }
         }
